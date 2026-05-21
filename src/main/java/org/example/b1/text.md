@@ -36,3 +36,6 @@ Sử dụng Spring AOP với `@Around Advice` để:
 - Tách biệt hoàn toàn logging khỏi business logic
 
 Giúp code sạch hơn, dễ bảo trì và mở rộng.
+
+
+pay
